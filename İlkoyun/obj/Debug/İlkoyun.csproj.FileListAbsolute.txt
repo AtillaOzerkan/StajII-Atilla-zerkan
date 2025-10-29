@@ -1,0 +1,16 @@
+C:\Users\atill\Desktop\Yazılım\İlkoyun\bin\Debug\İlkoyun.exe.config
+C:\Users\atill\Desktop\Yazılım\İlkoyun\bin\Debug\İlkoyun.exe
+C:\Users\atill\Desktop\Yazılım\İlkoyun\bin\Debug\İlkoyun.pdb
+C:\Users\atill\Desktop\Yazılım\İlkoyun\obj\Debug\İlkoyun.csproj.AssemblyReference.cache
+C:\Users\atill\Desktop\Yazılım\İlkoyun\obj\Debug\İlkoyun.csproj.CoreCompileInputs.cache
+C:\Users\atill\Desktop\Yazılım\İlkoyun\obj\Debug\İlkoyun.exe
+C:\Users\atill\Desktop\Yazılım\İlkoyun\obj\Debug\İlkoyun.pdb
+C:\Users\atill\Desktop\Yazılım\İlkoyun\obj\Debug\İlkoyun.exe.config
+C:\Users\atill\Desktop\Yazılım\Oyunlar\İlkoyun\bin\Debug\İlkoyun.exe.config
+C:\Users\atill\Desktop\Yazılım\Oyunlar\İlkoyun\bin\Debug\İlkoyun.exe
+C:\Users\atill\Desktop\Yazılım\Oyunlar\İlkoyun\bin\Debug\İlkoyun.pdb
+C:\Users\atill\Desktop\Yazılım\Oyunlar\İlkoyun\obj\Debug\İlkoyun.csproj.AssemblyReference.cache
+C:\Users\atill\Desktop\Yazılım\Oyunlar\İlkoyun\obj\Debug\İlkoyun.exe.config
+C:\Users\atill\Desktop\Yazılım\Oyunlar\İlkoyun\obj\Debug\İlkoyun.csproj.CoreCompileInputs.cache
+C:\Users\atill\Desktop\Yazılım\Oyunlar\İlkoyun\obj\Debug\İlkoyun.exe
+C:\Users\atill\Desktop\Yazılım\Oyunlar\İlkoyun\obj\Debug\İlkoyun.pdb
